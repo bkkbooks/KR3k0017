@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR3k0017/chant/v1/juan/33
+seq: 33
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 海録碎事跋宋思玉海録碎事跋宋思玉宋鄭夾漈通志葉翠巖海録搜求典雅為南渡藝林之冠夾漈隱君子也翠巖預參中祕與秦檜議不合出知泉州府拂衣而歸禮記儒行篇曰近文章砥礪廉隅其此之謂與海録一書鋟刻闕如向得一鈔本閲陳徵君眉公先生題跋興到筆隨白雲怡悅重加校訂日置几席間流連不忍釋手云康熙庚辰六月朔日諛亭宋思玉識
+  hash: sha256:54136d159e20c98e0e51e2c7309219974db62098d576f7cb5fa60ed4cbb1ea1d
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR3k0017_CHANT_033-1a.1-h}
+metadata:
+  title: 海錄碎事
+  edition:
+    short: chant
+  source:
+    repository: tls-texts
+    path: data/tls/KR3k0017.xml
+hash: sha256:3aadd12b043ff0e85bc678cb39e94cacd01169bf00bc64efb1d5360870137fcf
