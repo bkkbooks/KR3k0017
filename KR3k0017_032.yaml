@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 海錄碎事跋陳繼儒海錄碎事跋陳繼儒乙未四月二十一日讀竟時竹粉半墮柏燼初溫支枕少時起而題此眉公陳繼儒書於竿硯齋是書為內翰桐江所藏秀州包學憲瑞溪借至因得披讀一過博遜類說說郛雅遜清異雲仙雜記若入詩注是貧者之糧也仲醇又書
-  hash: sha256:80775d42f31cce2574f68b2ae743b388ef2371e0860958cfefde5a20baa2e1d0
+  text: 海録碎事跋陳繼儒海録碎事跋陳繼儒乙未四月二十一日讀竟時竹粉半墮柏燼初溫支枕少時起而題此眉公陳繼儒書於竿硯齋是書為內翰桐江所藏秀州包學憲瑞溪借至因得披讀一過博遜類説説郛雅遜清異雲仙雜記若入詩注是貧者之糧也仲醇又書
+  hash: sha256:4b4f5fcd6a2dcc0ad5cc4d3522734fe4e3904e305a07e8a78aab9513e085abcf
   markers:
   - {type: 'tls:head', offset: 0, content: '', id: KR3k0017_CHANT_032-1a.1-h}
 metadata:
@@ -15,4 +15,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3k0017.xml
-hash: sha256:7df09b9f7f726290055490eae63860a0d6b696bb7a40022ecf12e63375e4e983
+hash: sha256:9dbb6dbdea06ad8f47a8fdda7cb4e9bbeb92829fa652d615c46d49442b5c48aa
